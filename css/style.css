@@ -1,0 +1,23 @@
+body {
+  font-family: Arial, sans-serif;
+  padding: 20px;
+  line-height: 1.6;
+}
+
+button {
+  margin: 3px;
+  padding: 5px 10px;
+  cursor: pointer;
+}
+
+#mouseBox {
+  margin: 10px 0;
+  padding: 20px;
+  border: 1px solid #000;
+  width: 200px;
+}
+
+.highlight {
+  background: yellow;
+  font-weight: bold;
+}
